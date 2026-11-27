@@ -1,0 +1,169 @@
+{
+ "request_time": "2026-11-27T17:14:36+00:00",
+ "departures": {
+  "all": [
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:26",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:38",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:50",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:02",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:14",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:26",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:42",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:57",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "19:12",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   }
+  ]
+ }
+}

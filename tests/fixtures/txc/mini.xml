@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TransXChange xmlns="http://www.transxchange.org.uk/" CreationDateTime="2026-11-18T13:38:12" ModificationDateTime="2026-11-18T13:38:12" SchemaVersion="2.1">
+  <StopPoints>
+    <AnnotatedStopPointRef><StopPointRef>9400ZZSYCIR1</StopPointRef><CommonName>Cricket Inn Road To Sheffield</CommonName></AnnotatedStopPointRef>
+    <AnnotatedStopPointRef><StopPointRef>9400ZZSYHYP1</StopPointRef><CommonName>Hyde Park To Sheffield</CommonName></AnnotatedStopPointRef>
+    <AnnotatedStopPointRef><StopPointRef>9400ZZSYCAT1</StopPointRef><CommonName>Cathedral To City Hall</CommonName></AnnotatedStopPointRef>
+  </StopPoints>
+  <JourneyPatternSections>
+    <JourneyPatternSection id="JPS1">
+      <JourneyPatternTimingLink id="JPTL1">
+        <From><StopPointRef>9400ZZSYCIR1</StopPointRef><TimingStatus>PTP</TimingStatus></From>
+        <To><StopPointRef>9400ZZSYHYP1</StopPointRef><TimingStatus>OTH</TimingStatus></To>
+        <RouteLinkRef>RL1</RouteLinkRef><RunTime>PT2M0S</RunTime>
+      </JourneyPatternTimingLink>
+      <JourneyPatternTimingLink id="JPTL2">
+        <From><StopPointRef>9400ZZSYHYP1</StopPointRef><TimingStatus>OTH</TimingStatus></From>
+        <To><StopPointRef>9400ZZSYCAT1</StopPointRef><TimingStatus>PTP</TimingStatus></To>
+        <RouteLinkRef>RL2</RouteLinkRef><RunTime>PT3M30S</RunTime>
+      </JourneyPatternTimingLink>
+    </JourneyPatternSection>
+  </JourneyPatternSections>
+  <Services>
+    <Service>
+      <ServiceCode>TT</ServiceCode>
+      <Lines><Line id="SL1"><LineName>TT</LineName></Line></Lines>
+      <OperatingPeriod><StartDate>2026-12-03</StartDate><EndDate>2026-12-12</EndDate></OperatingPeriod>
+      <OperatingProfile><RegularDayType><DaysOfWeek><MondayToSunday/></DaysOfWeek></RegularDayType></OperatingProfile>
+      <Mode>tram</Mode>
+      <StandardService>
+        <Origin>Cricket Inn Road</Origin><Destination>Cathedral</Destination>
+        <JourneyPattern id="JP1"><DestinationDisplay>Cathedral</DestinationDisplay><Direction>outbound</Direction><RouteRef>RT1</RouteRef><JourneyPatternSectionRefs>JPS1</JourneyPatternSectionRefs></JourneyPattern>
+      </StandardService>
+    </Service>
+  </Services>
+  <VehicleJourneys>
+    <VehicleJourney>
+      <PrivateCode>A</PrivateCode>
+      <OperatingProfile>
+        <RegularDayType><DaysOfWeek><MondayToFriday/></DaysOfWeek></RegularDayType>
+        <SpecialDaysOperation><DaysOfNonOperation><DateRange><StartDate>2026-12-07</StartDate><EndDate>2026-12-08</EndDate></DateRange></DaysOfNonOperation></SpecialDaysOperation>
+        <BankHolidayOperation><DaysOfNonOperation><ChristmasDay/><BoxingDay/></DaysOfNonOperation></BankHolidayOperation>
+      </OperatingProfile>
+      <VehicleJourneyCode>VJ1</VehicleJourneyCode><ServiceRef>TT</ServiceRef><LineRef>SL1</LineRef><JourneyPatternRef>JP1</JourneyPatternRef><DepartureTime>08:20:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <PrivateCode>B</PrivateCode>
+      <OperatingProfile>
+        <RegularDayType><DaysOfWeek><Sunday/></DaysOfWeek></RegularDayType>
+        <BankHolidayOperation><DaysOfOperation><MayDay/></DaysOfOperation><DaysOfNonOperation><ChristmasDay/></DaysOfNonOperation></BankHolidayOperation>
+      </OperatingProfile>
+      <VehicleJourneyCode>VJ2</VehicleJourneyCode><ServiceRef>TT</ServiceRef><LineRef>SL1</LineRef><JourneyPatternRef>JP1</JourneyPatternRef><DepartureTime>09:00:00</DepartureTime>
+    </VehicleJourney>
+    <VehicleJourney>
+      <PrivateCode>C</PrivateCode>
+      <OperatingProfile><RegularDayType><DaysOfWeek><MondayToSaturday/></DaysOfWeek></RegularDayType></OperatingProfile>
+      <VehicleJourneyCode>VJ3</VehicleJourneyCode><ServiceRef>TT</ServiceRef><LineRef>SL1</LineRef><JourneyPatternRef>JP1</JourneyPatternRef><DepartureTime>23:55:00</DepartureTime>
+    </VehicleJourney>
+  </VehicleJourneys>
+</TransXChange>

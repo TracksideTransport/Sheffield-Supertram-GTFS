@@ -1,0 +1,313 @@
+{
+ "request_time": "2026-11-27T17:13:56+00:00",
+ "departures": {
+  "all": [
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:18",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:24",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:30",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:36",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:42",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:48",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:54",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:00",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:06",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:12",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:18",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:24",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:30",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:42",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:48",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "dir": "outbound",
+    "direction": "Middlewood",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "19:00",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "dir": "outbound",
+    "direction": "Malin Bridge",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "19:06",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   }
+  ]
+ }
+}

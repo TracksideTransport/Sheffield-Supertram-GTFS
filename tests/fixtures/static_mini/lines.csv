@@ -1,0 +1,7 @@
+line,dir,route_id,direction_id
+YELL,outbound,YELL,0
+YELL,inbound,YELL,1
+BLUE,outbound,BLUE,0
+BLUE,inbound,BLUE,1
+TT,outbound,TT,0
+TT,inbound,TT,1

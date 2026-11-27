@@ -1,0 +1,9 @@
+route_id,service_id,trip_id,trip_headsign,direction_id
+YELL,ALL,Y1,Meadowhall,1
+YELL,ALL,Y2,Meadowhall,1
+BLUE,ALL,B1,x,1
+TT,ALL,T1,x,1
+YELL,ALL,D1,Meadowhall,1
+YELL,ALL,D2,Meadowhall,1
+YELL,ALL,N1,Meadowhall,1
+YELL,SUNONLY,S1,Meadowhall,1

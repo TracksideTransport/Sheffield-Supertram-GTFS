@@ -1,0 +1,156 @@
+{
+ "elements": [
+  {
+   "type": "relation",
+   "id": 1,
+   "tags": {
+    "ref": "TT",
+    "colour": "#000000",
+    "name": "Supertram Tram-Train: A \u2192 B",
+    "route": "tram"
+   },
+   "members": [
+    {
+     "type": "way",
+     "role": "",
+     "geometry": [
+      {
+       "lat": 53.401,
+       "lon": -1.469
+      },
+      {
+       "lat": 53.4,
+       "lon": -1.47
+      },
+      {
+       "lat": 53.395,
+       "lon": -1.475
+      },
+      {
+       "lat": 53.39,
+       "lon": -1.48
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "role": "platform",
+     "geometry": [
+      {
+       "lat": 0,
+       "lon": 0
+      },
+      {
+       "lat": 0,
+       "lon": 1
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "role": "stop",
+     "lat": 0,
+     "lon": 0
+    },
+    {
+     "type": "way",
+     "role": "",
+     "geometry": [
+      {
+       "lat": 53.39,
+       "lon": -1.48
+      },
+      {
+       "lat": 53.386,
+       "lon": -1.4745
+      },
+      {
+       "lat": 53.3825,
+       "lon": -1.469
+      },
+      {
+       "lat": 53.3815,
+       "lon": -1.4685
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "relation",
+   "id": 2,
+   "tags": {
+    "ref": "TT",
+    "colour": "#000000",
+    "name": "Supertram Tram-Train: B \u2192 A",
+    "route": "tram"
+   },
+   "members": [
+    {
+     "type": "way",
+     "role": "",
+     "geometry": [
+      {
+       "lat": 53.3815,
+       "lon": -1.4685
+      },
+      {
+       "lat": 53.3825,
+       "lon": -1.469
+      },
+      {
+       "lat": 53.386,
+       "lon": -1.4745
+      },
+      {
+       "lat": 53.39,
+       "lon": -1.48
+      }
+     ]
+    },
+    {
+     "type": "way",
+     "role": "platform",
+     "geometry": [
+      {
+       "lat": 0,
+       "lon": 0
+      },
+      {
+       "lat": 0,
+       "lon": 1
+      }
+     ]
+    },
+    {
+     "type": "node",
+     "role": "stop",
+     "lat": 0,
+     "lon": 0
+    },
+    {
+     "type": "way",
+     "role": "",
+     "geometry": [
+      {
+       "lat": 53.39,
+       "lon": -1.48
+      },
+      {
+       "lat": 53.395,
+       "lon": -1.475
+      },
+      {
+       "lat": 53.4,
+       "lon": -1.47
+      },
+      {
+       "lat": 53.401,
+       "lon": -1.469
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

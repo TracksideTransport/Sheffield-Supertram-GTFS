@@ -1,0 +1,4 @@
+stop_id,stop_name,stop_lat,stop_lon
+9400ZZSYCAT1,Cathedral To City Hall,53.3825,-1.4690
+9400ZZSYCAT2,Cathedral From City Hall,53.3826,-1.4691
+9400ZZSYMHL,Meadowhall,53.4143,-1.4128

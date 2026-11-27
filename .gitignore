@@ -1,0 +1,11 @@
+.superpowers/
+.venv/
+build/
+__pycache__/
+*.pyc
+*.zip
+tools/*.jar
+.pytest_cache/
+data/source/
+docs/pitch-notes.md
+.DS_Store

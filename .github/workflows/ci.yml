@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+
+  validate-static-gtfs:
+    # Builds the static feed from the small TransXChange test sample (the real TNDS data is
+    # licensed and kept out of git) and gates on zero ERRORs from MobilityData's gtfs-validator.
+    # Validate the real feed locally with scripts/validate-static.sh before sharing it.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: actions/cache@v4
+        with:
+          path: tools/gtfs-validator.jar
+          key: gtfs-validator-${{ hashFiles('scripts/validate-static.sh') }}
+      - name: Build the sample feed
+        run: python -m supertram_gtfs build-static --txc tests/fixtures/txc
+      - name: Validate with MobilityData gtfs-validator (any ERROR fails)
+        run: bash scripts/validate-static.sh build/supertram-gtfs.zip
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gtfs-validator-report
+          path: build/validator-report/
+          retention-days: 14

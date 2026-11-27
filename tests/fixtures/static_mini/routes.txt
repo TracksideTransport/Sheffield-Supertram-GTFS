@@ -1,0 +1,4 @@
+route_id,agency_id,route_short_name,route_type
+YELL,TSY,YELL,0
+BLUE,TSY,BLUE,0
+TT,TSY,TT,0

@@ -1,0 +1,79 @@
+{
+ "request_time": "2026-11-27T17:15:12+00:00",
+ "departures": {
+  "all": [
+   {
+    "mode": "bus",
+    "line": "TT",
+    "dir": "outbound",
+    "direction": "Sheffield Cathedral",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:32",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "TT",
+    "dir": "outbound",
+    "direction": "Sheffield Cathedral",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "17:59",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "TT",
+    "dir": "outbound",
+    "direction": "Sheffield Cathedral",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:32",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "TT",
+    "dir": "outbound",
+    "direction": "Sheffield Cathedral",
+    "operator": "SYFT",
+    "date": "2026-11-27",
+    "aimed_departure_time": "18:59",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "source": "tnds, Vix",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     }
+    }
+   }
+  ]
+ }
+}

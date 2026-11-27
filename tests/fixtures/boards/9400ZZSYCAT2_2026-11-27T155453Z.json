@@ -1,0 +1,103 @@
+{
+ "request_time": "2026-11-27T15:54:53+00:00",
+ "departures": {
+  "all": [
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "line_name": "YELL",
+    "dir": "inbound",
+    "direction": "Meadowhall",
+    "operator": "SYFT",
+    "operator_name": "South Yorkshire Future Tram",
+    "date": "2026-11-27",
+    "aimed_departure_time": "15:52",
+    "best_departure_estimate": "16:08",
+    "source": "tnds, Vix",
+    "expected_departure_date": "2026-11-27",
+    "expected_departure_time": "16:08",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     },
+     "occupancy": {
+      "types": []
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "BLUE",
+    "line_name": "BLUE",
+    "dir": "inbound",
+    "direction": "Herdings Park",
+    "operator": "SYFT",
+    "operator_name": "South Yorkshire Future Tram",
+    "date": "2026-11-27",
+    "aimed_departure_time": "15:56",
+    "best_departure_estimate": "15:56",
+    "source": "tnds, Vix",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     },
+     "occupancy": {
+      "types": []
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "TT",
+    "line_name": "TT",
+    "dir": "inbound",
+    "direction": "Rotherham Parkgate",
+    "operator": "SYFT",
+    "operator_name": "South Yorkshire Future Tram",
+    "date": "2026-11-27",
+    "aimed_departure_time": "16:00",
+    "best_departure_estimate": "16:00",
+    "source": "tnds, Vix",
+    "expected_departure_date": null,
+    "expected_departure_time": null,
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     },
+     "occupancy": {
+      "types": []
+     }
+    }
+   },
+   {
+    "mode": "bus",
+    "line": "YELL",
+    "line_name": "YELL",
+    "dir": "inbound",
+    "direction": "Meadowhall",
+    "operator": "SYFT",
+    "operator_name": "South Yorkshire Future Tram",
+    "date": "2026-11-27",
+    "aimed_departure_time": "16:04",
+    "best_departure_estimate": "16:08",
+    "source": "tnds, Vix",
+    "expected_departure_date": "2026-11-27",
+    "expected_departure_time": "16:08",
+    "status": {
+     "cancellation": {
+      "value": false,
+      "reason": null
+     },
+     "occupancy": {
+      "types": []
+     }
+    }
+   }
+  ]
+ }
+}
